@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>髙橋一哉 | Portfolio</title>
+<meta name="description" content="髙橋一哉のポートフォリオ。ESP32-S3マルチエフェクター mefx-s3、ローカルAIエージェント、学習アプリなどの制作物。">
+<style>
+  :root{
+    --bg:#0f1115; --surface:#171a21; --surface2:#1e222c;
+    --text:#e8eaf0; --muted:#9aa3b2; --accent:#5eead4; --border:#2a2f3a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; line-height:1.7}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px}
+  header{padding:72px 0 40px}
+  .label{color:var(--accent); font-size:.85rem; letter-spacing:.15em; margin-bottom:12px}
+  h1{font-size:2.4rem; line-height:1.25; margin-bottom:16px}
+  .lead{color:var(--muted); max-width:640px}
+  .links{margin-top:24px; display:flex; gap:12px; flex-wrap:wrap}
+  .btn{display:inline-block; padding:8px 18px; border:1px solid var(--border); border-radius:999px; color:var(--text); background:var(--surface)}
+  .btn:hover{border-color:var(--accent); text-decoration:none}
+  section{padding:36px 0; border-top:1px solid var(--border)}
+  h2{font-size:1.35rem; margin-bottom:20px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  @media (max-width:640px){ .grid{grid-template-columns:1fr} h1{font-size:1.9rem} }
+  .card{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px}
+  .card h3{font-size:1.05rem; margin-bottom:8px}
+  .card p{color:var(--muted); font-size:.92rem}
+  .tags{margin-top:12px; display:flex; gap:6px; flex-wrap:wrap}
+  .tag{font-size:.75rem; padding:2px 10px; border-radius:999px; background:var(--surface2); color:var(--muted); border:1px solid var(--border)}
+  .skills{display:flex; gap:8px; flex-wrap:wrap}
+  .skill{padding:6px 14px; border-radius:8px; background:var(--surface); border:1px solid var(--border); font-size:.9rem}
+  footer{padding:32px 0 48px; border-top:1px solid var(--border); color:var(--muted); font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="label">PORTFOLIO</p>
+    <h1>髙橋 一哉</h1>
+    <p class="lead">日本工学院専門学校 AI07でクラウドとデータ工学を学びながら、電子工作とソフトウェアの個人制作を続けています。高校時代からの電子工作を土台に、ESP32-S3を使ったギター・ベース用マルチエフェクターや、ローカルLLMを使った小さなツールを自分で作って使っています。</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/TK-tqkoyakik">GitHub</a>
+      <!-- TODO: Xやnoteなど公開したいリンクがあればここに追加 -->
+    </div>
+  </header>
+
+  <section>
+    <h2>制作物</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>mefx-s3</h3>
+        <p>ESP32-S3を核にしたギター・ベース用マルチエフェクター。ホスト側で作った音の変化を小型デバイスで再現することをテーマに、KiCadでの基板設計、JLCPCBへのPCBA発注、Web Bluetoothでの操作までを一人で進めています。</p>
+        <div class="tags"><span class="tag">ESP32-S3</span><span class="tag">KiCad</span><span class="tag">Web Bluetooth</span><span class="tag">CS4270</span></div>
+        <p style="margin-top:12px"><a href="https://github.com/TK-tqkoyakik/mefx-s3-multi-effecter">リポジトリを見る</a></p>
+      </div>
+
+      <div class="card">
+        <h3>light-shelf-ai</h3>
+        <p>Ollamaを使ったローカル動作のマルチエージェント基盤。低スペックなノートPCでも動く構成を意識して作っています。</p>
+        <div class="tags"><span class="tag">Ollama</span><span class="tag">ローカルLLM</span><span class="tag">Python</span></div>
+        <p style="margin-top:12px"><a href="https://github.com/TK-tqkoyakik/light-shelf-ai">リポジトリを見る</a></p>
+      </div>
+
+      <div class="card">
+        <h3>資格学習アプリ</h3>
+        <p>自分の勉強用に作ったITパスポートと生成AIパスポートの学習アプリ。生成AIパスポートは2026年10月期の試験に合格しました。</p>
+        <div class="tags"><span class="tag">学習アプリ</span><span class="tag">生成AIパスポート合格</span></div>
+      </div>
+
+      <div class="card">
+        <h3>GTA探索マップ</h3>
+        <p>GTA VのFiveMロールプレイコミュニティ向けに、サーバーごとに版を分けた探索マップのスプレッドシートを継続して更新しています。</p>
+        <div class="tags"><span class="tag">FiveM</span><span class="tag">コミュニティ</span><span class="tag">継続更新</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>スキル</h2>
+    <div class="skills">
+      <span class="skill">TypeScript / JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">C#</span>
+      <span class="skill">ESP32-S3</span>
+      <span class="skill">KiCad</span>
+      <span class="skill">Ollama</span>
+      <span class="skill">Kubernetes</span>
+      <span class="skill">Git / GitHub</span>
+    </div>
+    <p style="color:var(--muted); margin-top:16px; font-size:.92rem">Raspberry Piをクラスタ化してKubernetesを動かした経験があります。</p>
+  </section>
+
+  <section>
+    <h2>資格</h2>
+    <div class="skills">
+      <span class="skill">生成AIパスポート 合格</span>
+      <!-- TODO: 取得した資格が増えたらここに追加 -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Kazuya Takahashi</p>
+  </footer>
+
+</div>
+</body>
+</html>
